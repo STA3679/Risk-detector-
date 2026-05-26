@@ -1,0 +1,6 @@
+{
+  "name": "Insider Risk Intel",
+  "description": "An administrative tool to analyze employee technical and behavioral factors for insider threat risk modeling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
